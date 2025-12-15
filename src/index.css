@@ -1,0 +1,306 @@
+/* =======================================================
+   TIPOGRAFÍAS
+   ======================================================= */
+
+/* Texto general y títulos con Roboto */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #cfe3d2; /* fondo más intenso */
+  color: #333;
+}
+
+/* Títulos principales */
+h1 {
+  font-family: 'Rock Salt', sans-serif;
+  margin: 0 0 10px 0;
+  color: #222;
+}
+h2, h3, h4, h5 {
+  font-family: 'Roboto', sans-serif;
+  margin: 0 0 10px 0;
+  color: #222;
+}
+
+
+/* =======================================================
+   NAVBAR (Rock Salt recta)
+   ======================================================= */
+nav {
+  background-color: #3f5d45;
+  padding: 0.2rem 0.4rem;     
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  font-family: 'Rock Salt', sans-serif;
+  font-style: normal;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2px;  /* ultra compacto */
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+nav li {
+  display: inline-block;
+}
+
+nav a {
+  color: #e0e0e0;
+  text-decoration: none;
+  font-weight: 500;
+  font-family: 'Rock Salt', sans-serif;
+  font-style: normal;
+  font-size: 8px;          /* ultra-mini */
+  line-height: 1;
+  padding: 1px 4px;        /* ultra-pequeño */
+  border-radius: 1px;
+  transition: all 0.2s ease;
+}
+
+nav a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-1px);
+}
+
+
+/* =======================================================
+   PRODUCTOS (Grilla estilizada)
+   ======================================================= */
+#lista-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin: 2rem;
+}
+
+#lista-productos li {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#lista-productos li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+#lista-productos li img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+
+/* =======================================================
+   FOOTER 
+   ======================================================= */
+
+.footer {
+  background-color: #3f5d45;
+  color: #e0e0e0;
+  padding: 15px 20px;
+  margin-top: 30px;
+  font-family: 'Rock Salt', sans-serif;
+  font-size: 12px;
+}
+
+.footer-content {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;  /*logo izq copy centro redes derecha*/
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+/* LOGO */
+
+.footer-logo {
+  flex: 0 0 auto;            /* no se estira */
+  display: flex;
+  flex-direction: column;     /* texto debajo del logo */
+  align-items: center;        /* centra imagen y texto horizontalmente */
+  justify-content: center;    /* centra verticalmente dentro del bloque */
+  text-align: center;
+}
+
+
+
+.footer-logo img {
+  height: 55px;         /* tamaño logo*/
+  width: auto;
+}
+
+.footer-logo-text {
+  font-size: 14px;
+  margin-top: 6px;   /* acerca logo al texto*/
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* COPY */
+
+.footer-copy {
+  flex: 1;
+  text-align: center;
+  margin: 0;            /*evita margenes automaticos*/
+  opacity: 0.85;
+}
+
+/* REDES SOCIALES */
+
+.footer-social {
+  flex: 0 0 auto;
+  text-align: right;
+}
+
+.footer-social-title {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.footer-social-icons a {
+  color: #e0e0e0;
+  font-size: 30px;
+  margin: 0 12px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-social-icons a:hover {
+  color: #ceb422;
+  transform: scale(1.3);
+}
+
+
+/* =======================================================
+   BOTONES ADMIN (Roboto)
+   ======================================================= */
+.btn-editar, .btn-eliminar {
+  padding: 8px 16px;
+  margin: 5px;
+  border: 2px solid;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Roboto', sans-serif;
+}
+
+.btn-editar {
+  background: #2E7D32;
+  color: white;
+  border-color: #2E7D32;
+}
+
+.btn-editar:hover {
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+  transform: translateY(-1px);
+}
+
+.btn-eliminar {
+  background: #C62828;
+  color: white;
+  border-color: #C62828;
+}
+
+.btn-eliminar:hover {
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+  transform: translateY(-1px);
+}
+
+
+/* =======================================================
+   ADMIN STYLES - MÁS LEGIBLE
+   ======================================================= */
+body.admin nav a {
+  font-size: 14px;
+  line-height: 1.2;
+  padding: 4px 10px;
+}
+
+body.admin nav ul {
+  gap: 1rem;
+}
+
+body.admin .btn-editar, 
+body.admin .btn-eliminar {
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 8px;
+}
+
+
+/* =======================================================
+   RESPONSIVE
+   ======================================================= */
+@media (max-width: 900px) {
+  #lista-productos {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  }
+
+  nav ul {
+    gap: 2px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .footer-logo, .footer-copy
+  .footer-social {
+    align-items: center;
+    text-align: center;
+  }
+
+  
+}
+
+
+  nav {
+    padding: 0.1rem 0.2rem;
+  }
+
+  nav ul {
+    gap: 1px;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    font-size: 8px;      /* ultra-mini móvil */
+    line-height: 1;
+    padding: 1px 4px;
+  }
+
+/* Animación carrito al agregar productos: shake suave */
+@keyframes shakeCarrito {
+  0% { transform: translateX(0); }
+  20% { transform: translateX(-3px); }
+  40% { transform: translateX(3px); }
+  60% { transform: translateX(-2px); }
+  80% { transform: translateX(2px); }
+  100% { transform: translateX(0); }
+}
+
+.carrito-animado {
+  animation: shakeCarrito 0.3s ease;
+}
